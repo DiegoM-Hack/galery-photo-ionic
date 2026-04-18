@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { AlertController } from '@ionic/angular';
 
 @Component({
   selector: 'app-tab1',
@@ -8,6 +9,15 @@ import { Component } from '@angular/core';
 })
 export class Tab1Page {
 
-  constructor() {}
+  constructor(private alertController: AlertController) {}
 
+  async mostrarAlerta() {
+    const alert = await this.alertController.create({
+      header: 'Hola 👋',
+      message: 'Esta es una alerta desde Ionic',
+      buttons: ['OK']
+    });
+
+    await alert.present();
+  }
 }

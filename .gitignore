@@ -68,3 +68,10 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+node_modules/
+www/
+android/build/
+android/.gradle/
+.DS_Store
+*.log
